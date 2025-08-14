@@ -1,0 +1,17 @@
+.stApp {
+    background-color: #f0f2f6;
+}
+.css-1d391kg {
+    background-color: #0A2647;
+    color: white;
+}
+.stButton>button {
+    background-color: #0A2647;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 5px;
+}
+.stButton>button:hover {
+    background-color: #08204A;
+}
